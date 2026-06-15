@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FDF0F5;
+  --foreground: #3D2030;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #FDF0F5;
+  color: #3D2030;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+::-webkit-scrollbar        { width: 6px; }
+::-webkit-scrollbar-track  { background: #FFD6E4; }
+::-webkit-scrollbar-thumb  { background: #FFB5C8; border-radius: 3px; }
